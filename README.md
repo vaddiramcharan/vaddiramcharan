@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/github-banner.png" alt="Ram Charan Vaddi — AI and Machine Learning" width="100%">
+  <img src="assets/github-banner.jpg" alt="Ram Charan Vaddi — AI and Machine Learning" width="100%">
 </p>
 
 <h1 align="center">Ram Charan Vaddi</h1>
