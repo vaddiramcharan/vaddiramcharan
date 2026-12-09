@@ -1,6 +1,6 @@
-<p align="center">
+<!--<p align="center">
   <img src="assets/github-banner.jpg" alt="Ram Charan Vaddi — AI and Machine Learning" width="100%">
-</p>
+</p>-->
 
 <h1 align="center">Ram Charan Vaddi</h1>
 <h3 align="center">Aspiring AI/ML Engineer | Generative AI | Machine Learning</h3>
